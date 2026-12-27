@@ -1,5 +1,5 @@
-function PopUser(){
-    return(
+function PopUser({isOpen}){
+    return isOpen && (
         <div
                 className="header__pop-user-set pop-user-set"
                 id="user-set-target"
